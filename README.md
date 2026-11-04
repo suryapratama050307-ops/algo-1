@@ -3,4 +3,4 @@
 ### NIM : I.2611175  
 
 deskripsi :  
-* **latihan github  
+* **latihan github**  
